@@ -14,4 +14,4 @@ Perkenalkan Bot Saya Yang Bernama FRIEND BOT Kini Sudah Mimin Publikasikan Secar
 7. Setup
 8. Fun
 
-Invite Bot Nya [Disini](https://dsc.gg/friendbot.gg/
+Invite Bot Nya [Disini](https://dsc.gg/friendbot.gg)
